@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-4-8",
+  "effortLevel": "high",
+  "permissions": {
+    "allow": [
+      "Bash(git log *)",
+      "Bash(git -C ../shared status)"
+    ],
+    "deny": [
+      "Bash(git push *)"
+    ],
+    "defaultMode": "default"
+  }
+}
